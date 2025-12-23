@@ -1,18 +1,30 @@
+# Core LangChain
 langchain
+langchain_core
+langchain-community
+langchain-text-splitters
+
+# LLM Integrations
+langchain-groq
+langchain_huggingface
+
+# Embeddings & Vector Stores
+sentence_transformers
+faiss-cpu
+chromadb
+langchain_chroma
+
+# Document Loaders
+pypdf
+pymupdf
+bs4
+wikipedia
+arxiv
+
+# Data & Storage
+pandas
+duckdb
+
+# Environment & Dev Tools
 python-dotenv
 ipykernel
-langchain-community
-pypdf
-bs4
-arxiv
-pymupdf
-wikipedia
-langchain-text-splitters
-chromadb
-sentence_transformers
-langchain_huggingface
-faiss-cpu
-langchain_chroma
-duckdb
-pandas
-langchain-groq

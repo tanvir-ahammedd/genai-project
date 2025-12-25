@@ -4,6 +4,9 @@ langchain_core
 langchain_community
 langchain-community
 langchain-text-splitters
+langchainhub
+
+langsmith
 
 # LLM Integrations
 langchain-groq
@@ -34,3 +37,6 @@ sse_starlette
 # Environment & Dev Tools
 python-dotenv
 ipykernel
+
+arxiv
+wikipedia
